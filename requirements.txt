@@ -1,0 +1,31 @@
+# Core agent framework
+langgraph
+langchain
+langchain-core
+langchain-community
+
+# LLM integration
+langchain-google-genai
+
+# Resume processing
+pypdf
+python-docx
+
+# Data validation
+pydantic
+pydantic-settings
+
+# Interface
+streamlit
+
+# Configuration
+python-dotenv
+pyyaml
+
+# Testing
+pytest
+pytest-asyncio
+
+# Utilities
+pandas
+numpy

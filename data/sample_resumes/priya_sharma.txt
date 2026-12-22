@@ -1,0 +1,16 @@
+﻿Name: Priya Sharma
+Email: priya.sharma@example.com
+Phone: +91 9000000002
+Experience: 3 years
+Skills: Python, Django, SQL, MySQL, JavaScript, React
+Education: B.Tech Information Technology
+
+Professional Summary:
+Backend Developer with 3 years of experience developing web applications
+and REST APIs using Python and Django.
+
+Projects:
+- Built Django REST APIs for business applications.
+- Developed SQL queries and database integrations.
+- Worked with React for frontend integration.
+- Participated in application testing and production support.

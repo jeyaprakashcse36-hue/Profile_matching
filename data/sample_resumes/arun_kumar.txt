@@ -1,0 +1,16 @@
+﻿Name: Arun Kumar
+Email: arun.kumar@example.com
+Phone: +91 9000000001
+Experience: 5 years
+Skills: Python, Django, FastAPI, SQL, PostgreSQL, Docker, AWS, Redis
+Education: B.E. Computer Science
+
+Professional Summary:
+Python Backend Developer with 5 years of experience building REST APIs,
+backend services and database-driven applications.
+
+Projects:
+- Developed Django and FastAPI backend applications.
+- Designed PostgreSQL database schemas and optimized SQL queries.
+- Deployed applications using Docker and AWS.
+- Implemented Redis caching for performance improvement.

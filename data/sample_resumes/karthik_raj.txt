@@ -1,0 +1,16 @@
+﻿Name: Karthik Raj
+Email: karthik.raj@example.com
+Phone: +91 9000000003
+Experience: 2 years
+Skills: Python, Flask, SQL, PostgreSQL, Pandas, NumPy, Git
+Education: B.Sc Computer Science
+
+Professional Summary:
+Junior Python Developer with 2 years of experience in Python development
+and data processing.
+
+Projects:
+- Developed Python scripts for data processing and automation.
+- Built Flask REST API endpoints.
+- Worked with PostgreSQL databases.
+- Used Pandas and NumPy for data analysis.
